@@ -352,3 +352,62 @@
 [2026-06-01 06:36:31] [INFO] RecommendationService: Switched strategy to POPULARITY_BASED
 [2026-06-01 06:36:31] [INFO] RecommendationService[POPULARITY_BASED]: 3 recommendation(s) for patron='P003'
 [2026-06-01 06:36:31] [INFO] InventoryService: Printed inventory report.
+[2026-06-01 10:50:34] [INFO] BranchService: Created branch - BR01 (Central Library)
+[2026-06-01 10:50:34] [INFO] BranchService: Created branch - BR02 (Kerala Branch)
+[2026-06-01 10:50:34] [INFO] BookFactory: Created new book - Book{isbn='9780132350884', title='Clean Code', author='Robert C. Martin', year=2008, genre='Technology', status=AVAILABLE}
+[2026-06-01 10:50:34] [INFO] BookService: Added book - 9780132350884
+[2026-06-01 10:50:34] [INFO] BookFactory: Created new book - Book{isbn='9780201633610', title='Design Patterns', author='Gang of Four', year=1994, genre='Technology', status=AVAILABLE}
+[2026-06-01 10:50:34] [INFO] BookService: Added book - 9780201633610
+[2026-06-01 10:50:34] [INFO] BookFactory: Created new book - Book{isbn='9780135957059', title='The Pragmatic Programmer', author='David Thomas', year=2019, genre='Technology', status=AVAILABLE}
+[2026-06-01 10:50:34] [INFO] BookService: Added book - 9780135957059
+[2026-06-01 10:50:34] [INFO] BookFactory: Created new book - Book{isbn='9780061965784', title='Sapiens', author='Yuval Noah Harari', year=2011, genre='History', status=AVAILABLE}
+[2026-06-01 10:50:34] [INFO] BookService: Added book - 9780061965784
+[2026-06-01 10:50:34] [INFO] BookFactory: Created new book - Book{isbn='9780743273565', title='The Great Gatsby', author='F. Scott Fitzgerald', year=1925, genre='Fiction', status=AVAILABLE}
+[2026-06-01 10:50:34] [INFO] BookService: Added book - 9780743273565
+[2026-06-01 10:50:34] [INFO] BookFactory: Created new book - Book{isbn='9780062316097', title='The Alchemist', author='Paulo Coelho', year=1988, genre='Fiction', status=AVAILABLE}
+[2026-06-01 10:50:34] [INFO] BookService: Added book - 9780062316097
+[2026-06-01 10:50:34] [INFO] BranchService: Added book isbn='9780132350884' to branch='BR01'
+[2026-06-01 10:50:34] [INFO] BranchService: Added book isbn='9780201633610' to branch='BR01'
+[2026-06-01 10:50:34] [INFO] BranchService: Added book isbn='9780135957059' to branch='BR01'
+[2026-06-01 10:50:34] [INFO] BranchService: Added book isbn='9780061965784' to branch='BR01'
+[2026-06-01 10:50:34] [INFO] BranchService: Added book isbn='9780743273565' to branch='BR02'
+[2026-06-01 10:50:34] [INFO] BranchService: Added book isbn='9780062316097' to branch='BR02'
+[2026-06-01 10:50:34] [INFO] PatronFactory: Created patron with given ID - Patron{id='P001', name='Sriram Viswanathan', email='sriram@email.com', borrowed=0}
+[2026-06-01 10:50:34] [INFO] PatronService: Registered patron with ID - P001
+[2026-06-01 10:50:34] [INFO] PatronFactory: Created patron with given ID - Patron{id='P002', name='Ashray', email='Ashray@email.com', borrowed=0}
+[2026-06-01 10:50:34] [INFO] PatronService: Registered patron with ID - P002
+[2026-06-01 10:50:34] [INFO] PatronFactory: Created patron with given ID - Patron{id='P003', name='Pawan Kumar', email='pawan@email.com', borrowed=0}
+[2026-06-01 10:50:34] [INFO] PatronService: Registered patron with ID - P003
+[2026-06-01 10:50:34] [INFO] PatronService: Added genre preference 'Technology' for patron P001
+[2026-06-01 10:50:34] [INFO] PatronService: Added genre preference 'Fiction' for patron P001
+[2026-06-01 10:50:34] [INFO] PatronService: Added genre preference 'History' for patron P002
+[2026-06-01 10:50:34] [INFO] Search[TITLE]: query='code'
+[2026-06-01 10:50:34] [INFO] Search[TITLE]: found 1 result(s)
+[2026-06-01 10:50:34] [INFO] Search[AUTHOR]: query='Martin'
+[2026-06-01 10:50:34] [INFO] Search[AUTHOR]: found 1 result(s)
+[2026-06-01 10:50:34] [INFO] Search[GENRE]: query='Fiction'
+[2026-06-01 10:50:34] [INFO] Search[GENRE]: found 2 result(s)
+[2026-06-01 10:50:34] [INFO] Search[ISBN]: query='9780132350884'
+[2026-06-01 10:50:34] [INFO] Search[ISBN]: found 1 result(s)
+[2026-06-01 10:50:34] [INFO] LendingService: Checkout - patron='P001' isbn='9780132350884' record='LR-87E5CB1C'
+[2026-06-01 10:50:34] [INFO] [AUDIT] [BOOK_CHECKED_OUT] Book checked out: Clean Code | patron=P001 isbn=9780132350884
+[2026-06-01 10:50:34] [INFO] LendingService: Checkout - patron='P002' isbn='9780061965784' record='LR-C56B080E'
+[2026-06-01 10:50:34] [INFO] [AUDIT] [BOOK_CHECKED_OUT] Book checked out: Sapiens | patron=P002 isbn=9780061965784
+[2026-06-01 10:50:34] [INFO] ReservationService: Reserved isbn='9780132350884' for patron='P003'
+[2026-06-01 10:50:34] [INFO] [AUDIT] [BOOK_RESERVED] Book reserved: Clean Code | patron=P003 isbn=9780132350884
+[2026-06-01 10:50:34] [INFO] ReservationService: Reserved isbn='9780132350884' for patron='P002'
+[2026-06-01 10:50:34] [INFO] [AUDIT] [BOOK_RESERVED] Book reserved: Clean Code | patron=P002 isbn=9780132350884
+[2026-06-01 10:50:34] [INFO] LendingService: Return - patron='P001' isbn='9780132350884'
+[2026-06-01 10:50:34] [INFO] [AUDIT] [BOOK_RETURNED] Book returned: Clean Code | patron=P001 isbn=9780132350884
+[2026-06-01 10:50:34] [INFO] ReservationService: Notifying patron=P003 - book available isbn=9780132350884
+[2026-06-01 10:50:34] [INFO] [AUDIT] [RESERVATION_AVAILABLE] Reserved book is now available | patron=P003 isbn=9780132350884
+[2026-06-01 10:50:34] [INFO] [NOTIFICATION] Patron 'P003': 📚 Great news! The book you reserved (ISBN: 9780132350884) is now available. Please pick it up within 3 days.
+[2026-06-01 10:50:34] [INFO] BookService: Updated book - 9780743273565
+[2026-06-01 10:50:34] [INFO] PatronService: Updated patron - P001
+[2026-06-01 10:50:34] [INFO] BranchService: Transferred isbn='9780201633610' from 'BR01' to 'BR02'
+[2026-06-01 10:50:34] [INFO] [AUDIT] [BOOK_TRANSFERRED] Book transferred from BR01 to BR02 | patron=null isbn=9780201633610
+[2026-06-01 10:50:34] [INFO] [NOTIFICATION] Patron 'null': Your reserved book (ISBN: 9780201633610) has been transferred. Please check with your branch.
+[2026-06-01 10:50:34] [INFO] RecommendationService[GENRE_BASED]: 3 recommendation(s) for patron='P001'
+[2026-06-01 10:50:34] [INFO] RecommendationService: Switched strategy to POPULARITY_BASED
+[2026-06-01 10:50:34] [INFO] RecommendationService[POPULARITY_BASED]: 3 recommendation(s) for patron='P003'
+[2026-06-01 10:50:34] [INFO] InventoryService: Printed inventory report.
